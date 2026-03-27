@@ -1,5 +1,5 @@
 <?php
-include 'db.php';
+include '../repository/db.php';
 
 if (isset($_GET['id'])) {
     $id = $_GET['id'];
@@ -7,6 +7,7 @@ if (isset($_GET['id'])) {
     $stmt->execute(['id' => $id]);
 }
 
-header("Location: index.php");
+// Redireciona de volta para a listagem
+header("Location: list.php?excluido=1");
 exit;
 ?>

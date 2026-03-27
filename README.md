@@ -19,3 +19,10 @@ Este projeto é um CRUD básico desenvolvido com PHP e MySQL.
      );
      ```
 4. Acesse `http://localhost/meu-crud-php/index.php`.
+
+git init
+git add .
+git commit -m "CRUD completo com campo assunto e README finalizado"
+
+git branch -M main
+git push -u origin main
