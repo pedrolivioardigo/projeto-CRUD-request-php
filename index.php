@@ -1,7 +1,10 @@
 <?php include 'db.php'; ?>
 <!DOCTYPE html>
 <html lang="pt-br">
-<head><title>Lista de Itens</title></head>
+<head>
+    <link href="https://cdn.jsdelivr.net" rel="stylesheet">
+    
+    <title>Lista de Itens</title></head>
 <body>
     <h1>Itens Cadastrados</h1>
     <a href="create.php">Adicionar Novo Item</a>
